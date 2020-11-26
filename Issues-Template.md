@@ -7,6 +7,10 @@ This is a template for creating an issue post. Please either use this template o
 
 **Server jar** (Vanilla, Spiggot, Paper, etc.) (optional): 
 
+**Script** (The script that gave the error): 
+
+**Device/Branch** (Computer, Turtle, or PDA. Specify if Advanced): 
+
 **Issue description**: 
 
 **Possible solution** (optional): 
