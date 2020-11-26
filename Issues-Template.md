@@ -1,0 +1,9 @@
+This is a template for creating an issue post. Please either use this template or include the information in it when making an issue post.
+
+**Game version**: 
+**Modpack/mods being used**: 
+**Server jar** (Vanilla, Spiggot, Paper, etc.) (optional): 
+**Issue description**: 
+**Possible solution** (optional): 
+
+If you have tried any solutions, or have any other information that you think is relevant, please include it.
