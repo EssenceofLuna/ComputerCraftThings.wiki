@@ -12,4 +12,4 @@ This is a template for creating an issue post. Please either use this template o
 **Possible solution** (optional): 
 
 
-If you have tried any solutions, or have any other information that you think is relevant, please include it.
+If you have tried any solutions, or have any other information that you think is relevant, please include it. If you can, include a screenshot of the issue as well.
